@@ -1,0 +1,42 @@
+# ==============================================================================
+# Requirements - Traffic Sign Recognition Using Deep Learning (GTSRB)
+# ==============================================================================
+# NOTE ON PYTORCH + CUDA:
+# - In Google Colab, PyTorch and Torchvision are pre-installed with CUDA support.
+#   You generally do NOT need to reinstall torch/torchvision in Colab.
+# - Locally with an NVIDIA GPU, install the CUDA-enabled PyTorch wheel matching
+#   your NVIDIA driver from https://pytorch.org/get-started/locally/
+#   Example (CUDA 12.x):
+#     pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+# ==============================================================================
+
+# Deep Learning Framework
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Scientific Computing & Data Manipulation
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Machine Learning Metrics & Splitting
+scikit-learn>=1.3.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# Progress Bars & Utilities
+tqdm>=4.65.0
+
+# Dataset Download (Kaggle API)
+kaggle>=1.6.0
+
+# Interactive Demo (Phase 7)
+gradio>=4.0.0
+
+# Notebook Support (Local VS Code / Jupyter)
+jupyter>=1.0.0
+ipykernel>=6.25.0

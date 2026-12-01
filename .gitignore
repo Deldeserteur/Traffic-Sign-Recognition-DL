@@ -1,0 +1,64 @@
+# ==============================================================================
+# Traffic Sign Recognition (GTSRB) - .gitignore
+# ==============================================================================
+
+# --- Datasets (keep large datasets outside version control) ---
+data/
+dataset/
+datasets/
+gtsrb/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# --- Credentials & Secrets (NEVER commit API keys or Kaggle tokens) ---
+kaggle.json
+.kaggle/
+.env
+.env.*
+*credentials*.json
+*secret*
+
+# --- Model Checkpoints (large binary weights) ---
+checkpoints/*.pt
+checkpoints/*.pth
+checkpoints/*.ckpt
+checkpoints/*.bin
+checkpoints/*.onnx
+!checkpoints/.gitkeep
+
+# --- Python / Virtual Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
+
+# --- Jupyter Notebook ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- IDEs & Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS Artifacts ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs & Temporary Files ---
+*.log
+tmp/
+temp/
